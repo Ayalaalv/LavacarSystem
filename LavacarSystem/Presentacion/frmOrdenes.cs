@@ -15,6 +15,7 @@ namespace LavacarSystem.Presentacion
         public frmOrdenes()
         {
             InitializeComponent();
+            Estilos.AplicarEstilo(this);
         }
 
         private void frmOrdenes_Load(object sender, EventArgs e)

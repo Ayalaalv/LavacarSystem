@@ -13,6 +13,7 @@ namespace LavacarSystem.Presentacion
         public frmVehiculos()
         {
             InitializeComponent();
+            Estilos.AplicarEstilo(this);
         }
 
         private void frmVehiculos_Load(object sender, EventArgs e)
