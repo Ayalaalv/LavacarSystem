@@ -7,6 +7,8 @@ namespace LavacarSystem.Presentacion
         public frmMenuPrincipal()
         {
             InitializeComponent();
+            Estilos.AplicarEstilo(this);
+            CargarLogo();
         }
 
         private void frmMenuPrincipal_Load(object sender, EventArgs e)
@@ -19,6 +21,14 @@ namespace LavacarSystem.Presentacion
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
+        }
+
+        private void CargarLogo()
+        {
+            string rutaLogo = Path.Combine(AppContext.BaseDirectory, "Recursos", "logo.jpg");
+
+            if (File.Exists(rutaLogo))
+                picLogo.Image = Image.FromFile(rutaLogo);
         }
 
         private void btnClientes_Click(object sender, EventArgs e)

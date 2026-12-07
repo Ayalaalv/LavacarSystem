@@ -1,3 +1,6 @@
 <Solution>
+  <Folder Name="/Recursos/">
+    <File Path="../../../../../../Downloads/logo.jpg" />
+  </Folder>
   <Project Path="LavacarSystem.csproj" />
 </Solution>
